@@ -31,8 +31,7 @@ If you have a particularly nifty piece of code you'd like to share, post it in [
 
 [#thewarpath](https://screeps.slack.com/messages/thewarpath/) has a community driven slack-bot that lets you know about any military action around the world. It can provide you entertainment, or inspiration for your own offensive or defensive code writing.
 
-[#random](https://screeps.slack.com/messages/random/) and [#exception_thrown](https://screeps.slack.com/messages/exception_thrown/) can provide you with random off-topic things or raging rants about the game or other players.
-
+[#random](https://screeps.slack.com/messages/random/) can provide you with an outlet for off-topic things. Other games, odd YouTube videos, funny pictures are common things to see or post in there.
 
 ## 1.2 Posting code
 When you want to share a piece of code, be it for asking for help, sharing with others, or referring to a specific variable or function name, there are three ways of doing it.

@@ -48,7 +48,7 @@ Below are a few reference links that will serve you well, whether you're a begin
 
 ## 2.1 Official Screeps API documentation
 
-The [API Reference](http://support.screeps.com/hc/en-us/articles/203084991-API-Reference) is the official documentation of the game's API. You will find an inheritance tree on the main page, as well as all of the available constants starting around halfway down the page. Individual classes are defined on the pages listed on the right.
+The [API Reference](http://support.screeps.com/hc/en-us/articles/203084991-API-Reference) is the official documentation of the game's API. You will find an inheritance tree on the main page, as well as all of the available constants starting around halfway down the page. Individual classes are defined on the pages listed on the right. A slack-bot response will give you the link to it, if you type `!docs` in one of your messages.
 
 If you are looking for how to do something, try to ask yourself, "If I made the game, where would I put this feature?" For instance, since pathfinding requires locations to function, the first place I would look for pathfinding API calls would be the `RoomPosition` page. There, you would find the `findPathTo` function, which also links to `Room.findPath`, which will also link you to the `PathFinder` object.
 

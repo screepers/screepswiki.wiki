@@ -1,3 +1,5 @@
+NOTE: This page is incomplete, and is a work in progress.
+
 Just starting out? Check out these tips for newcomers. This will introduce you to the basics of slack, reference links, and community driven code that can enhance your screeps experience.
 
 _This page can be edited by anyone with a github account. If you have something to share that falls within the scope of this topic, please do!_

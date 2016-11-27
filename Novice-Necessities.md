@@ -8,8 +8,8 @@ _This page can be edited by anyone with a github account. If you have something 
   * [1.1 Channels, where to find help, and where to find information](#11-channels-where-to-find-help-and-where-to-find-information)
   * [1.2 Posting code](#12-posting-code)
 * [2. Important reference links](#2-important-reference-links)
-  * [2.1 Official Screeps API documentation](#official-screeps-api-documentation)
-  * [2.2 Lodash documentation](#lodash-documentation)
+  * [2.1 Official Screeps API documentation](#21-official-screeps-api-documentation)
+  * [2.2 Lodash documentation](#22-lodash-documentation)
 * [3. Community driven and developer code](#3-community-driven-and-developer-code)
   * [3.1 LoAN and alliances](#loan-and-alliances)
   * [3.2 screepers](#screepers)
@@ -41,3 +41,15 @@ First, there is the inline option. Place a single back tick before and after the
 The second option is a multi-line option. Place three back ticks before and after the text you want to share. This is typically used to show console output, or a few lines of code (picture needed)
 
 The third way, which is best for longer pieces of code, is the snippet. Click on the plus sign to the left of where you type, and select snippet. In the popup it gives you, ensure you use the language drop down on top to select the appropriate language so it highlights properly. ![snippet](http://i.imgur.com/X0OoV80.png)
+
+## 2. Important reference links
+
+Below are a few reference links that will serve you well, whether you're a beginner or an experienced veteran of the game.
+
+## 2.1 Official Screeps API documentation
+
+The [API Reference](http://support.screeps.com/hc/en-us/articles/203084991-API-Reference) is the official documentation of the game's API. You will find an inheritance tree on the main page, as well as all of the available constants starting around halfway down the page. Individual classes are defined on the pages listed on the right.
+
+If you are looking for how to do something, try to ask yourself, "If I made the game, where would I put this feature?" For instance, since pathfinding requires locations to function, the first place I would look for pathfinding API calls would be the `RoomPosition` page. There, you would find the `findPathTo` function, which also links to `Room.findPath`, which will also link you to the `PathFinder` object.
+
+## 2.2 Lodash documentation
